@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Карта на замърсяванията - Русе</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Карта на замърсяванията - Русе</h1>
+
+    <div id="instructions">
+        <h3>Указания</h3>
+        <ul>
+            <li>Кликнете върху картата, за да отбележите точка (чернова).</li>
+            <li>Попълнете типа и описанието в менюто отдолу.</li>
+            <li>Натиснете "Добави замърсяване", за да се запише в облака.</li>
+            <li>Всеки с този линк ще види промените веднага!</li>
+        </ul>
+        <button id="closeInstructions">Разбрах</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="form">
+        <label>Тип замърсяване:
+            <select id="pollutionType">
+                <option value="Препълнени контейнери, боклуци около коша">Препълнени контейнери</option>
+                <option value="Боклуци по река Дунав">Боклуци по река Дунав</option>
+                <option value="Боклуци натрупани на едно място">Натрупани боклуци</option>
+            </select>
+        </label>
+        <label>Описание:
+            <input type="text" id="description" placeholder="Кратко описание">
+        </label>
+        <label>Снимка:
+            <input type="file" id="imageInput" accept="image/*">
+        </label>
+        <button id="addPollutionBtn">Добави замърсяване</button>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
